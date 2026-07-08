@@ -1,0 +1,13 @@
+// Task 1: "Hello, World!" with Hardware - Blinking an LED
+
+void setup() {
+  pinMode(13, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(13, HIGH);  // LED ON
+  delay(1000);             // Wait 1 second
+
+  digitalWrite(13, LOW);   // LED OFF
+  delay(1000);             // Wait 1 second
+}
