@@ -1,0 +1,3 @@
+[wokwi]
+version = 1
+firmware = "code/BLINK_LED/BLINK_LED.ino"
